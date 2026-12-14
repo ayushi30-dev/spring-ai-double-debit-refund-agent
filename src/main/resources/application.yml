@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: spring-ai-double-debit-refund-agent
+  datasource:
+    url: jdbc:postgresql://localhost:5432/banking_ai
+    username: bank_user
+    password: bank_password
+  jpa:
+    hibernate:
+      ddl-auto: update
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: qwen2.5:7b
+          temperature: 0.0
